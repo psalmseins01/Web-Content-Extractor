@@ -7,7 +7,12 @@ authors = [
     { name = "Anthony Gbobo", email = "psalmseins@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "lxml>=6.2.0",
+    "requests>=2.34.2",
+    "uvicorn>=0.54.0",
+]
 
 [project.scripts]
 web-content-extractor = "web_content_extractor:main"
